@@ -25,7 +25,7 @@
   </tr>
 </table>
 
-**Last workflow run:** 2026-12-09
+**Last workflow run:** 2026-12-11
 
 Check [here](https://github.com/OpenSourceAWE/AWEMeta.jl/actions) for the detailed results.
 
